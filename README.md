@@ -76,7 +76,6 @@ python-stdlib-guide/
 ├── LICENSE                    # лицензия MIT
 ├── stdlib_navigator.html      # навигатор по всем примерам
 ├── index.html                 # редирект на навигатор (для GitHub Pages)
-├── .github/workflows/pages.yml  # деплой навигатора на GitHub Pages
 ├── screenshots/               # скриншоты для этого README
 ├── examples/                  # все примеры (13 файлов)
 │   ├── syntax_basics.py       # основы синтаксиса
