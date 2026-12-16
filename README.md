@@ -14,18 +14,19 @@
 
 | Файл | Тема |
 |---|---|
-| [syntax_basics.py](syntax_basics.py) | Базовый синтаксис: переменные, типы, строки, коллекции, условия, циклы, функции, исключения, итераторы |
-| [oop.py](oop.py) | Объектно-ориентированное программирование: классы, наследование, декораторы, `dataclasses`, абстрактные классы, протоколы |
-| [math_numbers.py](math_numbers.py) | Математика и числа: `math`, `statistics`, `decimal`, `fractions` и работа с числами |
-| [text_datetime_formats.py](text_datetime_formats.py) | Текст, дата и время, форматы: `re`, `string`, `datetime`, `time`, `json`, `csv`, `xml` |
-| [containers.py](containers.py) | Контейнеры и итераторы: `collections`, `itertools`, `functools`, `dataclasses`, `heapq` |
-| [database_sqlite.py](database_sqlite.py) | Базы данных: `sqlite3` — таблицы, запросы, транзакции, параметризация |
-| [network_stdlib.py](network_stdlib.py) | Сеть: сокеты TCP/UDP, HTTP-сервер и клиент, `urllib`, электронная почта |
-| [concurrency_web.py](concurrency_web.py) | Многопоточность и процессы: `threading`, `multiprocessing`, `concurrent.futures`, `asyncio`, подпроцессы, тесты, логирование |
-| [serialization_hash.py](serialization_hash.py) | Сериализация, хеши и архивы: `pickle`, `shelve`, `hashlib`, `hmac`, `zipfile`, `tarfile`, сжатие |
-| [debugging_tools.py](debugging_tools.py) | Отладка и интроспекция: `pprint`, `inspect`, `traceback`, `pdb`, `timeit`, профилирование |
-| [dev_tools.py](dev_tools.py) | Инструменты разработчика: конфиги (`configparser`, `tomllib`), `importlib`, виртуальные окружения, сравнение текстов |
-| [gui_tkinter.py](gui_tkinter.py) | GUI на `tkinter`: виджеты, меню, таблицы, канва, диалоги — небольшое демо-приложение |
+| [syntax_basics.py](examples/syntax_basics.py) | Базовый синтаксис: переменные, типы, строки, коллекции, условия, циклы, функции, исключения, итераторы |
+| [oop.py](examples/oop.py) | Объектно-ориентированное программирование: классы, наследование, декораторы, `dataclasses`, абстрактные классы, протоколы |
+| [math_numbers.py](examples/math_numbers.py) | Математика и числа: `math`, `statistics`, `decimal`, `fractions` и работа с числами |
+| [text_datetime_formats.py](examples/text_datetime_formats.py) | Текст, дата и время, форматы: `re`, `string`, `datetime`, `time`, `json`, `csv`, `xml` |
+| [json_formats.py](examples/json_formats.py) | JSON: `dump`/`load`, JSON Lines (NDJSON), обработка ошибок, `Decimal` |
+| [containers.py](examples/containers.py) | Контейнеры и итераторы: `collections`, `itertools`, `functools`, `dataclasses`, `heapq` |
+| [database_sqlite.py](examples/database_sqlite.py) | Базы данных: `sqlite3` — таблицы, запросы, транзакции, параметризация |
+| [network_stdlib.py](examples/network_stdlib.py) | Сеть: сокеты TCP/UDP, HTTP-сервер и клиент, `urllib`, электронная почта |
+| [concurrency_web.py](examples/concurrency_web.py) | Многопоточность и процессы: `threading`, `multiprocessing`, `concurrent.futures`, `asyncio`, подпроцессы, тесты, логирование |
+| [serialization_hash.py](examples/serialization_hash.py) | Сериализация, хеши и архивы: `pickle`, `shelve`, `hashlib`, `hmac`, `zipfile`, `tarfile`, сжатие |
+| [debugging_tools.py](examples/debugging_tools.py) | Отладка и интроспекция: `pprint`, `inspect`, `traceback`, `pdb`, `timeit`, профилирование |
+| [dev_tools.py](examples/dev_tools.py) | Инструменты разработчика: конфиги (`configparser`, `tomllib`), `importlib`, виртуальные окружения, сравнение текстов |
+| [gui_tkinter.py](examples/gui_tkinter.py) | GUI на `tkinter`: виджеты, меню, таблицы, канва, диалоги — небольшое демо-приложение |
 | [stdlib_navigator.html](stdlib_navigator.html) | HTML-навигатор по всем примерам (см. ниже) |
 
 ## HTML-навигатор
@@ -33,6 +34,16 @@
 Файл [stdlib_navigator.html](stdlib_navigator.html) — тот же справочник в виде одной веб-страницы: структура «категория → файл → раздел», поиск, подсветка синтаксиса, копирование готового кода.
 
 GitHub не рендерит HTML-вложения при просмотре репозитория, поэтому скачай файл (`git clone` или кнопка Raw → Save) и открой его в браузере локально. Каждый раздел в навигаторе — самодостаточный скрипт: импорты и зависимости уже включены, можно скопировать и запустить.
+
+## 📸 Скриншоты
+
+HTML-навигатор — категории, файлы и разделы с поиском:
+
+![HTML-навигатор: категории, файлы и разделы](screenshots/html-navigator.png)
+
+Открытый раздел — полный код с подсветкой, номерами строк и кнопками «Открыть файл» / «Копировать код»:
+
+![Открытый раздел с подсветкой кода](screenshots/html-code.png)
 
 ## Быстрый старт
 
@@ -45,7 +56,7 @@ GitHub не рендерит HTML-вложения при просмотре р�
 
 ```bash
 git clone https://github.com/<твой-username>/python-stdlib-guide.git
-cd python-stdlib-guide
+cd python-stdlib-guide/examples
 
 python syntax_basics.py   # базовый синтаксис
 python oop.py             # классы и ООП
@@ -53,26 +64,32 @@ python containers.py      # коллекции и итераторы
 # ... любой другой файл по теме
 ```
 
-Каждый `.py` файл — самостоятельная демо-программа: запускаешь файл целиком и смотришь вывод по разделам. Исключение — [gui_tkinter.py](gui_tkinter.py): он открывает окно приложения (в Linux может понадобиться пакет `python3-tk`, например `sudo apt install python3-tk`).
+Каждый `.py` файл — самостоятельная демо-программа: запускаешь файл целиком и смотришь вывод по разделам. Исключение — [gui_tkinter.py](examples/gui_tkinter.py): он открывает окно приложения (в Linux может понадобиться пакет `python3-tk`, например `sudo apt install python3-tk`).
 
 ## Структура репозитория
 
 ```
 python-stdlib-guide/
-├── syntax_basics.py          # основы синтаксиса
-├── oop.py                    # ООП
-├── math_numbers.py           # математика и числа
-├── text_datetime_formats.py  # текст, дата, форматы
-├── containers.py             # контейнеры и итераторы
-├── database_sqlite.py        # SQLite
-├── network_stdlib.py         # сеть
-├── concurrency_web.py        # потоки, процессы, асинхронность
-├── serialization_hash.py     # сериализация, хеши, архивы
-├── debugging_tools.py        # отладка и интроспекция
-├── dev_tools.py              # инструменты разработчика
-├── gui_tkinter.py            # GUI на tkinter
-├── stdlib_navigator.html     # навигатор по всем примерам
-└── README.md
+├── README.md                  # этот файл
+├── LICENSE                    # лицензия MIT
+├── stdlib_navigator.html      # навигатор по всем примерам
+├── screenshots/               # скриншоты для этого README
+├── examples/                  # все примеры (13 файлов)
+│   ├── syntax_basics.py       # основы синтаксиса
+│   ├── oop.py                 # ООП
+│   ├── math_numbers.py        # математика и числа
+│   ├── text_datetime_formats.py  # текст, дата, форматы
+│   ├── json_formats.py        # JSON и JSON Lines
+│   ├── containers.py          # контейнеры и итераторы
+│   ├── database_sqlite.py     # SQLite
+│   ├── network_stdlib.py      # сеть
+│   ├── concurrency_web.py     # потоки, процессы, асинхронность
+│   ├── serialization_hash.py  # сериализация, хеши, архивы
+│   ├── debugging_tools.py     # отладка и интроспекция
+│   ├── dev_tools.py           # инструменты разработчика
+│   └── gui_tkinter.py         # GUI на tkinter
+├── .gitignore
+└── .gitattributes
 ```
 
 ## Проверка примеров

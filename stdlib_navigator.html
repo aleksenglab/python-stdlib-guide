@@ -197,7 +197,7 @@ function openCode(file,line,label){
   document.getElementById('modal-meta').textContent='📄 '+file+':'+start;
   document.getElementById('modal-code').innerHTML=hl(code).map((l,i)=>'<span class="ln">'+(start+i)+'</span>'+l).join('\n');
   const btn=document.getElementById('btn-open');
-  btn.href=encodeURI(file)+(start?'#L'+start:'');
+  btn.href='examples/'+encodeURI(file)+(start?'#L'+start:'');
   btn.style.display=file?'':'none';
   document.getElementById('modal-overlay').classList.add('visible');
   document.getElementById('modal-close').focus();
